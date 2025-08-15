@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Count It:</h1>
+      <h2 id="count-el">0</h2>
+      <button id="increment-btn">INCREMENT</button>
+      <button id="decrement-btn">DECREMENT</button>
+      <button id="save-btn">SAVE</button>
+      <button id="reset-btn">RESET</button>
+      <button id="initialize-btn">INITIALIZE</button>
+      <p id="saved-el">Previous entries:&nbsp;</p>
+    </div>
+    <footer id="footer-el">&copy;&nbsp;</footer>
+    <script>
+      const year = new Date().getFullYear();
+      document.getElementById(
+        "footer-el"
+      ).textContent += `${year} Oussama BADR.`;
+    </script>
+    <script src="index.js"></script>
+  </body>
+</html>

@@ -1,0 +1,81 @@
+body {
+  background-image: url("sheeps.jpg");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  font-family: "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell;
+  font-weight: bold;
+  text-align: center;
+  height: 100vh;
+}
+
+.container {
+  position: relative;
+  top: 5vh;
+  background: white;
+  max-width: 80%;
+  margin: auto;
+  border: 3px solid black;
+  border-radius: 10px;
+}
+
+h1 {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  color: black;
+}
+
+h2 {
+  font-size: 50px;
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: black;
+}
+
+button {
+  border: none;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  color: white;
+  font-weight: bold;
+  width: 100px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:active {
+  font-weight: normal;
+}
+
+#increment-btn {
+  background: #02238d;
+}
+
+#decrement-btn {
+  background: #e65057;
+}
+
+#save-btn {
+  background: darkgreen;
+}
+
+#reset-btn {
+  background: #666669;
+}
+
+#initialize-btn {
+  background: #8d8d91;
+}
+#saved-el {
+  color: gray;
+}
+
+footer {
+  position: absolute;
+  width: 100%;
+  top: 98vh;
+}
+
+#footer-el {
+  color: gainsboro;
+}
