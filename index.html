@@ -4,9 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="index.css" />
-    <title>Document</title>
+    <title>Count it</title>
   </head>
   <body>
+    <div id="success-modal" class="modal">
+      <div id="success-save" class="modal-content">
+        <span id="close-success" class="close">&times;</span>
+        <p>Your changes have been saved.</p>
+      </div>
+    </div>
     <div class="container">
       <h1>Count It:</h1>
       <h2 id="count-el">0</h2>
@@ -15,7 +21,9 @@
       <button id="save-btn">SAVE</button>
       <button id="reset-btn">RESET</button>
       <button id="initialize-btn">INITIALIZE</button>
-      <p id="saved-el">Previous entries:&nbsp;</p>
+      <p id="entries-el">Your Entrisdsdsdes:&nbsp;</p>
+      <p id="total-el">Total is:&nbsp;</p>
+      <p id="last-edit"></p>
     </div>
     <footer id="footer-el">&copy;&nbsp;</footer>
     <script>
